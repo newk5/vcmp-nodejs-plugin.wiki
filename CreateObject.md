@@ -1,26 +1,26 @@
 Constructor
 > let Object = server.createObject (model, world, pos x, pos y, pos z, alpha);
 
-* Object.delete: function ( )
-* Object.setShotReportEnabled: function (bool)
-* Object.isShotReportEnabled: function ( )
-* Object.isTouchedReportEnabled: function ( )
-* Object.isStreamedForPlayer: function (instance)
-* Object.setTouchedReportEnabled: function (bool)
-* Object.moveBy: function ( arg0, arg1, arg2, arg3 )
-* Object.setAlpha: function ( arg0, arg1 )
-* Object.getAlpha: function ( )
-* Object.getPosition: function ( )
-* Object.rotateByEuler: function ( arg0, arg1, arg2, arg3 )
-* Object.getRotation: function ( )
-* Object.moveTo: function ( arg0, arg1, arg2, arg3 )
-* Object.setWorld: function ( arg0 )
-* Object.setPosition: function ( arg0, arg1, arg2 )
-* Object.getModel: function ( )
-* Object.getWorld: function ( )
-* Object.rotateToEuler: function ( arg0, arg1, arg2, arg3 )
-* Object.rotateBy: function ( arg0, arg1, arg2, arg3, arg4 )
-* Object.rotateTo: function ( arg0, arg1, arg2, arg3, arg4 )
-* Object.getRotationEuler: function ( )
-* Object.getId: function ( )
-* Object.print: function()
+* Object.delete ();
+* Object.setShotReportEnabled (Boolean)
+* Object.isShotReportEnabled ();
+* Object.isTouchedReportEnabled ();
+* Object.isStreamedForPlayer (Instance);
+* Object.setTouchedReportEnabled (Instance);
+* Object.moveBy (arg0, arg1, arg2, arg3);
+* Object.setAlpha ( arg0, arg1 )
+* Object.getAlpha ();
+* Object.getPosition ();
+* Object.rotateByEuler ( arg0, arg1, arg2, arg3 )
+* Object.getRotation ();
+* Object.moveTo ( arg0, arg1, arg2, arg3 )
+* Object.setWorld (Integer)
+* Object.setPosition ( arg0, arg1, arg2 )
+* Object.getModel ();
+* Object.getWorld ();
+* Object.rotateToEuler ( arg0, arg1, arg2, arg3 )
+* Object.rotateBy ( arg0, arg1, arg2, arg3, arg4 )
+* Object.rotateTo ( arg0, arg1, arg2, arg3, arg4 )
+* Object.getRotationEuler ();
+* Object.getId ();
+* Object.print ();
