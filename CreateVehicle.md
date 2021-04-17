@@ -56,8 +56,8 @@ Constructor
 
 Handlings
 
-* Vehicle.setHandlingRule (Integer rules, Float value);
+* Vehicle.setHandlingRule (Integer [rules](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Rules), Float value);
 * Vehicle.resetHandling ();
-* Vehicle.getHandlingRule ( arg0 );
-* Vehicle.handlingRuleExists ( arg0 );
-* Vehicle.resetHandlingRule ( arg0 );
+* Vehicle.getHandlingRule (rule);
+* Vehicle.handlingRuleExists (rule);
+* Vehicle.resetHandlingRule (rule);
