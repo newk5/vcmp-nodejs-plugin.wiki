@@ -3,7 +3,7 @@ Constructor
 
 * Vehicle.delete ();
 * Vehicle.setSpawnRotationEuler (Pos x, Pos y, Pos z);
-* Vehicle.isStreamedForPlayer (Instance);
+* Vehicle.isStreamedForPlayer ([Instance](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player));
 * Vehicle.getSpawnRotationEuler ();
 * Vehicle.getTurrentRotation ();
 * Vehicle.setIdleRespawnTimeout (Integer timeout);
