@@ -1,5 +1,5 @@
 constructor``
-let Pickup = server.createPickup (400, player.getWorld (), 1,  player.getPosition().x, player.getPosition().y, player.getPosition().z, 50, false);
+let Pickup = server.createPickup (model, world, quantity, pos x, pos y, pos z, alpha, automatic);
 
 
 ***
