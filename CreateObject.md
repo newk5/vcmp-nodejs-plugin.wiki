@@ -5,7 +5,7 @@ Constructor
 * Object.setShotReportEnabled (Boolean)
 * Object.isShotReportEnabled ();
 * Object.isTouchedReportEnabled ();
-* Object.isStreamedForPlayer (Instance);
+* Object.isStreamedForPlayer ([Instance](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player));
 * Object.setTouchedReportEnabled (Instance);
 * Object.moveBy (arg0, arg1, arg2, arg3);
 * Object.setAlpha ( arg0, arg1 )
