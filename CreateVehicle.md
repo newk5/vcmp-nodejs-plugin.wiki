@@ -1,27 +1,63 @@
 Constructor
 > let Vehicle = server.createVehicle (model, world, pos x, pos y, pos z, angle, primary colour, secondary colour);
 
-* Vehicle.setRadio: function ( arg0 )
-* Vehicle.setHandlingRule: function ( arg0, arg1 )
-* Vehicle.resetHandling: function ( )
-* Vehicle.getPosition: function ( )
-* Vehicle.getRadio: function ( )
-* Vehicle.getImmunityFlags: function ( )
-* Vehicle.setSpeed: function ( arg0, arg1, arg2, arg3, arg4 )
-* Vehicle.getImmunities: function ( )
-* Vehicle.isWrecked: function ( )
-* Vehicle.detonate: function ( )
-* Vehicle.setTurnSpeed: function ( arg0, arg1, arg2, arg3, arg4 )
-* Vehicle.setSpawnRotation: function ( arg0, arg1, arg2, arg3 )
-* Vehicle.getSpawnRotation: function ( )
-* Vehicle.setColours: function ( arg0, arg1 )
-* Vehicle.getLightsData: function ( )
-* Vehicle.getHandlingRule: function ( arg0 )
-* Vehicle.setRotation: function ( arg0, arg1, arg2, arg3 )
-* Vehicle.getSpeed: function ( arg0 )
-* Vehicle.setOption: function ( arg0, arg1 )
-* Vehicle.setSpawnPosition: function ( arg0, arg1, arg2 )
-* Vehicle.getColours: function ( )
-* Vehicle.getId: function ( )
-* Vehicle.isValid: function ( )
-* Vehicle.print: function()
+* Vehicle.delete ();
+* Vehicle.setSpawnRotationEuler (Pos x, Pos y, Pos z);
+* Vehicle.isStreamedForPlayer (Instance);
+* Vehicle.getSpawnRotationEuler ();
+* Vehicle.getTurrentRotation ();
+* Vehicle.setIdleRespawnTimeout (Integer timeout);
+* Vehicle.getIdleRespawnTimeout ();
+* Vehicle.getSyncController ();
+* Vehicle.getSyncReason ();
+* Vehicle.setWorld (Integer world);
+* Vehicle.getWorld ();
+* Vehicle.getModel ();
+* Vehicle.getOccupant (Integer id);
+* Vehicle.respawn ();
+* Vehicle.setImmunities ();
+* Vehicle.setHealth (Integer health);
+* Vehicle.getTurnSpeed (Integer speed);
+* Vehicle.setImmunityFlags (Flags);
+* Vehicle.getRotation ();
+* Vehicle.getOption (Option);
+* Vehicle.setRotationEuler (Pos x, Pos y, Pos z);
+* Vehicle.setLightsData (Boolean);
+* Vehicle.setTaxiLight (Boolean);
+* Vehicle.setPosition (Pos x, Pos y, Pos z);
+* Vehicle.getDamage ();
+* Vehicle.getRotationEuler ();
+* Vehicle.setDamage (Integer);
+* Vehicle.getSpawnPosition ();
+* Vehicle.getDamageHex ();
+* Vehicle.getHealth ();
+* Vehicle.getTaxiLight ();
+* Vehicle.setRadio (Integer id);
+* Vehicle.getPosition ();
+* Vehicle.getRadio ();
+* Vehicle.getImmunityFlags ();
+* Vehicle.setSpeed ( arg0, arg1, arg2, arg3, arg4 );
+* Vehicle.getImmunities ();
+* Vehicle.isWrecked ();
+* Vehicle.detonate ();
+* Vehicle.setTurnSpeed ( arg0, arg1, arg2, arg3, arg4 );
+* Vehicle.setSpawnRotation ( arg0, arg1, arg2, arg3 );
+* Vehicle.getSpawnRotation ();
+* Vehicle.setColours (Primary colour, Secondary colour);
+* Vehicle.getLightsData ();
+* Vehicle.setRotation ( arg0, arg1, arg2, arg3 );
+* Vehicle.getSpeed ( arg0 );
+* Vehicle.setOption ( arg0, arg1 );
+* Vehicle.setSpawnPosition (Pos x, Pos y, Pos x);
+* Vehicle.getColours ();
+* Vehicle.getId ();
+* Vehicle.isValid ();
+* Vehicle.print ();
+
+Handlings
+
+* Vehicle.setHandlingRule ( arg0, arg1 );
+* Vehicle.resetHandling ();
+* Vehicle.getHandlingRule ( arg0 );
+* Vehicle.handlingRuleExists ( arg0 );
+* Vehicle.resetHandlingRule ( arg0 );
