@@ -2,7 +2,6 @@ Constructor:
 >  Server: server
 
 * server.getObject: function ( arg0 )
-* server.createObject: function ( arg0, arg1, arg2, arg3, arg4, arg5 )
 * server.getCheckPoint: function ( arg0 )
 * server.createCoordBlip: function ()
 * server.setAltitudeLimit: function ()
@@ -14,13 +13,11 @@ Constructor:
 * server.setGameSpeed: function ()
 * server.getGameSpeed: function ()
 * server.showMapObject: function ()
-* server.createExplosion: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6 )
 * server.getAltitudeLimit: function ()
 * server.setOption: function ()
 * server.isAddressBanned: function ()
 * server.getCoordBlipInfo: function ( arg0 )
 * server.getAllPlayers: function ( )
-* server.createVehicle: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )
 * server.getWaterLevel: function ()
 * server.hideMapObject: function ()
 * server.removeKeyBind: function ()
@@ -94,5 +91,8 @@ Constructor:
 * server.print: function()
 
 1. Constructors
- >- server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 )
- >- server.createPickup: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )
+ >- server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 );
+ >- server.createPickup: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 );
+ >- server.createObject: function ( arg0, arg1, arg2, arg3, arg4, arg5 );
+ >- server.createExplosion: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6 );
+ >- server.createVehicle: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 );
