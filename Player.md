@@ -81,13 +81,11 @@ constructor
 * player.isOnFire ();
 * player.isCrouching ();
 * player.getVehicle ();
-* player.getDrunkHandling ();
 * player.getWantedLevel ();
 * player.getPlayerClass ();
 * player.getAmmoAtSlot (Integer);
 * player.restoreCamera ();
 * player.isAway ();
-* player.setDrunkHandling (Integer level);
 * player.setAnimation (Integer group, Integer anim);
 * player.redirectToServer (Ip, Port, Nickname, Serverpass, Userpass);
 * player.setDrunkVisuals (Integer);
@@ -97,3 +95,8 @@ constructor
 * player.getDrunkVisuals ();
 * player.removeWeapon (Integer);
 * player.getId ();
+
+handlings
+
+* player.getDrunkHandling ();
+* player.setDrunkHandling (Integer level);
