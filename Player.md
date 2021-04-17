@@ -8,7 +8,7 @@ constructor
 * player.setName: function (string)
 * player.getState: function ( )
 * player.getWeaponAtSlot: function (integer)
-* player.isStreamedForPlayer: function ( arg0 )
+* player.isStreamedForPlayer: function (Instance)
 * player.setSecondaryWorld: function (integer)
 * player.setCameraPosition: function (float fPosX, float fPosY, float fPosZ, float fLookX, float fLookY, float fLookZ)
 * player.getStandingOnObject: function ( )
