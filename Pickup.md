@@ -1,6 +1,6 @@
-  'isStreamedForPlayer: function ( instance )',
-  'setAutomaticTimer: function ( integer )',
-  'getAutomaticTimer: function ( )',
+  'isStreamedForPlayer: function ( instance )'
+  'setAutomaticTimer: function ( integer )'
+  'getAutomaticTimer: function ( )'
   'setAlpha: function ( integer )',
   'getWorld: function ( )',
   'getPosition: function ( )',
