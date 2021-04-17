@@ -58,6 +58,6 @@ Handlings
 
 * Vehicle.setHandlingRule (Integer [rules](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Rules), Float value);
 * Vehicle.resetHandling ();
-* Vehicle.getHandlingRule (rule);
-* Vehicle.handlingRuleExists (rule);
-* Vehicle.resetHandlingRule (rule);
+* Vehicle.getHandlingRule (Integer rule);
+* Vehicle.handlingRuleExists (Integer rule);
+* Vehicle.resetHandlingRule (Integer rule);
