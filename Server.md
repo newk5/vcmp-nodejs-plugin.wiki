@@ -3,96 +3,96 @@ Constructor:
 
 ***
 
-* 'getObject: function ( arg0 )',
-*   'createObject: function ( arg0, arg1, arg2, arg3, arg4, arg5 )',
-*   'getCheckPoint: function ( arg0 )',
-*   'createCoordBlip: function ()',
-*   'setAltitudeLimit: function ()',
-*   'banAddress: function ()',
-*   'unbanAddress: function ()',
-*   'addRadioStream: function ()',
-*   'getPickup: function ( arg0 )',
-*   'getPlayer: function ( arg0 )',
-*   'setGameSpeed: function ()',
-*   'getGameSpeed: function ()',
-*   'showMapObject: function ()',
-*   'createExplosion: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6 )',
-*   'getAltitudeLimit: function ()',
-*   'setOption: function ()',
-*   'isAddressBanned: function ()',
-*   'getCoordBlipInfo: function ( arg0 )',
-*   'getAllPlayers: function ( )',
-*   'createVehicle: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )',
-*   'getWaterLevel: function ()',
-*   'hideMapObject: function ()',
-*   'removeKeyBind: function ()',
-*   'getOption: function ()',
-*   'addPlayerClass: function ()',
-*   'getVehicle: function ( arg0 )',
-*   'getAllVehicles: function ( )',
-*   'getGravity: function ()',
-*   'destroyCoordBlip: function ()',
-*   'resetWeaponData: function ()',
-*   'findPlayer: function ( arg0 )',
-*   'setHandlingRule: function ()',
-*   'getHandlingRule: function ()',
-*   'resetHandling: function ()',
-*   'createPickup: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )',
-*   'playSound: function ()',
-*   'getKeyBind: function ()',
-*   'registerKeyBind: function ()',
-*   'setWaterLevel: function ()',
-*   'sendGameMessage: function ( arg0, arg1, arg2 )',
-*   'setTimeRate: function ()',
-*   'setHour: function ()',
-*   'getHour: function ()',
-*   'rewireEvents: function ()',
-*   'setMinute: function ()',
-*   'getMinute: function ()',
-*   'setUnloaded: function ()',
-*   'getTimeRate: function ()',
-*   'setWeather: function ()',
-*   'setFallTimer: function ()',
-*   'getWeather: function ()',
-*   'getFallTimer: function ()',
-*   'setGravity: function ()',
-*   'setServerName: function ()',
-*   'getServerName: function ()',
-*   'getServerVersion: function ()',
-*   'getServerPort: function ()',
-*   'getPlayerLimit: function ()',
-*   'getGameModeText: function ()',
-*   'setPlayerLimit: function ()',
-*   'shutdownServer: function ()',
-*   'setGameModeText: function ()',
-*   'setWorldBounds: function ()',
-*   'getWorldBounds: function ()',
-*   'sendPluginCommand: function ()',
-*   'setSpawnScreenPlayerPos: function ()',
-*   'getServerPassword: function ()',
-*   'getVehiclesForcedRespawnAltitude: function ()',
-*   'resetHandlingRule: function ()',
-*   'sendGameMessageToAll: function ()',
-*   'setKillCommandDelay: function ()',
-*   'setServerPassword: function ()',
-*   'showAllMapObjects: function ()',
-*   'removeAllKeyBinds: function ()',
-*   'resetAllVehicleHandlings: function ()',
-*   'setSpawnScreenCameraLookAt: function ()',
-*   'getWastedSettings: function ()',
-*   'setSpawnScreenCameraPos: function ()',
-*   'setWeaponDataValue: function ()',
-*   'resetAllWeaponData: function ()',
-*   'sendClientMessage: function ()',
-*   'sendClientMessageToAll: function ()',
-*   'setWastedSettings: function ()',
-*   'setVehiclesForcedRespawnAltitude: function ()',
-*   'getUnusedKeybindSlot: function ()',
-*   'isWeaponDataValueModified: function ()',
-*   'removeRadioStream: function ()',
-*   'getWeaponDataValue: function ()',
-*   'resetWeaponDataValue: function ()',
-*   'handlingRuleExists: function ()',
-*   'getKillCommandDelay: function ()',
-*   'createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 )',
-*   'print: function()'
+* getObject: function ( arg0 )
+* createObject: function ( arg0, arg1, arg2, arg3, arg4, arg5 )
+* getCheckPoint: function ( arg0 )
+* createCoordBlip: function ()
+* setAltitudeLimit: function ()
+* banAddress: function ()
+* unbanAddress: function ()
+* addRadioStream: function ()
+* getPickup: function ( arg0 )
+* getPlayer: function ( arg0 )
+* setGameSpeed: function ()
+* getGameSpeed: function ()
+* showMapObject: function ()
+* createExplosion: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6 )
+* getAltitudeLimit: function ()
+* setOption: function ()
+* isAddressBanned: function ()
+* getCoordBlipInfo: function ( arg0 )
+* getAllPlayers: function ( )
+* createVehicle: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )
+* getWaterLevel: function ()
+* hideMapObject: function ()
+* removeKeyBind: function ()
+* getOption: function ()
+* addPlayerClass: function ()
+* getVehicle: function ( arg0 )
+* getAllVehicles: function ( )
+* getGravity: function ()
+* destroyCoordBlip: function ()
+* resetWeaponData: function ()
+* findPlayer: function ( arg0 )
+* setHandlingRule: function ()
+* getHandlingRule: function ()
+* resetHandling: function ()
+* createPickup: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )
+* playSound: function ()
+* getKeyBind: function ()
+* registerKeyBind: function ()
+* setWaterLevel: function ()
+* sendGameMessage: function ( arg0, arg1, arg2 )
+* setTimeRate: function ()
+* setHour: function ()
+* getHour: function ()
+* rewireEvents: function ()
+* setMinute: function ()
+* getMinute: function ()
+* setUnloaded: function ()
+* getTimeRate: function ()
+* setWeather: function ()
+* setFallTimer: function ()
+* getWeather: function ()
+* getFallTimer: function ()
+* setGravity: function ()
+* setServerName: function ()
+* getServerName: function ()
+* getServerVersion: function ()
+* getServerPort: function ()
+* getPlayerLimit: function ()
+* getGameModeText: function ()
+* setPlayerLimit: function ()
+* shutdownServer: function ()
+* setGameModeText: function ()
+* setWorldBounds: function ()
+* getWorldBounds: function ()
+* sendPluginCommand: function ()
+* setSpawnScreenPlayerPos: function ()
+* getServerPassword: function ()
+* getVehiclesForcedRespawnAltitude: function ()
+* resetHandlingRule: function ()
+* sendGameMessageToAll: function ()
+* setKillCommandDelay: function ()
+* setServerPassword: function ()
+* showAllMapObjects: function ()
+* removeAllKeyBinds: function ()
+* resetAllVehicleHandlings: function ()
+* setSpawnScreenCameraLookAt: function ()
+* getWastedSettings: function ()
+* setSpawnScreenCameraPos: function ()
+* setWeaponDataValue: function ()
+* resetAllWeaponData: function ()
+* sendClientMessage: function ()
+* sendClientMessageToAll: function ()
+* setWastedSettings: function ()
+* setVehiclesForcedRespawnAltitude: function ()
+* getUnusedKeybindSlot: function ()
+* isWeaponDataValueModified: function ()
+* removeRadioStream: function ()
+* getWeaponDataValue: function ()
+* resetWeaponDataValue: function ()
+* handlingRuleExists: function ()
+* getKillCommandDelay: function ()
+* createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 )
+* print: function()
