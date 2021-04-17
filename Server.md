@@ -86,12 +86,12 @@ Constructor:
 
 Handlings
 
-* server.handlingRuleExists();
-* server.setHandlingRule();
-* server.getHandlingRule();
-* server.resetHandling();
+* server.handlingRuleExists(Integer rule);
+* server.setHandlingRule(Integer [rules](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Rules), Float value);
+* server.getHandlingRule(Integer rule);
+* server.resetHandling(Integer rule);
 * server.resetAllVehicleHandlings();
-* server.resetHandlingRule();
+* server.resetHandlingRule(Integer rule);
 
 Constructors
 
