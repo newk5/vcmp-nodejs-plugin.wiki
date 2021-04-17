@@ -1,6 +1,5 @@
 Constructor
-> let Vehicle =
-
+> let Vehicle = server.createVehicle (model, world, pos x, pos y, pos z, angle, primary colour, secondary colour);
 
 * setRadio: function ( arg0 )
 * setHandlingRule: function ( arg0, arg1 )
