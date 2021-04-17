@@ -1,4 +1,4 @@
-constructor``
+constructor__
 let Pickup = server.createPickup (model, world, quantity, pos x, pos y, pos z, alpha, automatic);
 
 
