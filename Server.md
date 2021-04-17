@@ -84,7 +84,7 @@ Constructor:
 * server.getKillCommandDelay ();
 * server.print ();
 
-handling
+Handlings
 
 * server.handlingRuleExists();
 * server.setHandlingRule();
