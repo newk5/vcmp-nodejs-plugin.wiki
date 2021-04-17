@@ -1,8 +1,6 @@
 constructor
 > let Pickup = server.createPickup (model, world, quantity, pos x, pos y, pos z, alpha, automatic);
 
-***
-
 * Pickup.isStreamedForPlayer: function (instance)
 * Pickup.setAutomaticTimer: function (integer)
 * Pickup.getAutomaticTimer: function ( )
