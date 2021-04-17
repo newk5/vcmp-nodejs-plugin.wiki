@@ -1,16 +1,23 @@
-* 'isStreamedForPlayer: function ( arg0 )',* 
-*   'setAutomaticTimer: function ( arg0 )',
-*   'getAutomaticTimer: function ( )',
-*   'setAlpha: function ( arg0 )',
-*   'getWorld: function ( )',
-*   'getPosition: function ( )',
-*   'getAlpha: function ( )',
-*   'setAutomatic: function ( arg0 )',
-*   'getQuantity: function ( )',
-*   'setOption: function ( arg0, arg1 )',
-*   'setWorld: function ( arg0 )',
-*   'refresh: function ( )',
-*   'isAutomatic: function ( )',
-*   'setPosition: function ( arg0, arg1, arg2 )',
-*   'getModel: function ( )',
-*   'delete: function ( )',
+constructor:
+let Pickup = 
+
+
+***
+
+
+* isStreamedForPlayer: function (instance)
+* setAutomaticTimer: function (integer)
+* getAutomaticTimer: function ( )
+* setAlpha: function (integer)
+* getWorld: function ( )
+* getPosition: function ( )
+* getAlpha: function ( )
+* setAutomatic: function (bool)
+* getQuantity: function ( )
+* setOption: function ( arg0, arg1 )
+* setWorld: function (integer)
+* refresh: function ( )
+* isAutomatic: function ( )
+* setPosition: function (float, float, float)
+* getModel: function ( )
+* delete: function ( )
