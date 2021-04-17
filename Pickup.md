@@ -1,4 +1,7 @@
   'isStreamedForPlayer: function ( instance )'
+
+***
+
   'setAutomaticTimer: function ( integer )'
   'getAutomaticTimer: function ( )'
   'setAlpha: function ( integer )',
