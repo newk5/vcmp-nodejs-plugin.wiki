@@ -1,6 +1,6 @@
 Constructor
 > let Object = server.createObject (model, world, pos x, pos y, pos z, alpha);
-<div>kjkj</div>
+
 * Object.delete ();
 * Object.setShotReportEnabled (Boolean)
 * Object.isShotReportEnabled ();
