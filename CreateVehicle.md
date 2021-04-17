@@ -1,0 +1,28 @@
+Constructor
+> let Vehicle =
+
+
+* setRadio: function ( arg0 )
+* setHandlingRule: function ( arg0, arg1 )
+* resetHandling: function ( )
+* getPosition: function ( )
+* getRadio: function ( )
+* getImmunityFlags: function ( )
+* setSpeed: function ( arg0, arg1, arg2, arg3, arg4 )
+* getImmunities: function ( )
+* isWrecked: function ( )
+* detonate: function ( )
+* setTurnSpeed: function ( arg0, arg1, arg2, arg3, arg4 )
+* setSpawnRotation: function ( arg0, arg1, arg2, arg3 )
+* getSpawnRotation: function ( )
+* setColours: function ( arg0, arg1 )
+* getLightsData: function ( )
+* getHandlingRule: function ( arg0 )
+* setRotation: function ( arg0, arg1, arg2, arg3 )
+* getSpeed: function ( arg0 )
+* setOption: function ( arg0, arg1 )
+* setSpawnPosition: function ( arg0, arg1, arg2 )
+* getColours: function ( )
+* getId: function ( )
+* isValid: function ( )
+* print: function()
