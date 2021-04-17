@@ -1,99 +1,99 @@
 constructor
 > Player: player
 
-* player.sendStream: function (stream)
-* player.getName: function ( )
-* player.setName: function (string)
-* player.getState: function ( )
-* player.getWeaponAtSlot: function (integer)
-* player.isStreamedForPlayer: function (Instance)
-* player.setSecondaryWorld: function (integer)
-* player.setCameraPosition: function (float fPosX, float fPosY, float fPosZ, float fLookX, float fLookY, float fLookZ)
-* player.getStandingOnObject: function ( )
-* player.removeFromVehicle: function ( )
-* player.setSpectateTarget: function (instance)
-* player.isCompatibleWithWorld: function (integer)
-* player.getSpectateTarget: function ( )
-* player.requestModuleList: function ( )
-* player.getInVehicleStatus: function ( )
-* player.getSecondaryWorld: function ( )
-* player.getStandingOnVehicle: function ( )
-* player.isAdmin: function ( )
-* player.getIP: function ( )
-* player.setAdmin: function (integer)
-* player.kick: function ( )
-* player.ban: function ( )
-* player.isSpawned: function ( )
-* player.getUniqueId: function ( )
-* player.setSkin: function (integer)
-* player.setWorld: function (integer)
-* player.setScore: function (integer)
-* player.isTyping: function ( )
-* player.setWeaponSlot: function (integer)
-* player.setMoney: function (integer)
-* player.getWeaponSlot: function ( )
-* player.getWorld: function ( )
-* player.forceSpawn: function ( )
-* player.forceSelect: function ( )
-* player.getColourHex: function ( )
-* player.setHealth: function (integer)
-* player.getArmour: function ( )
-* player.getImmunities: function ( )
-* player.getHeading: function ( )
-* player.getAlpha: function ( )
-* player.setTeam: function (integer)
-* player.getInVehicleSlot: function ( )
-* player.setOption: function ( arg0, arg1 )
-* player.getHealth: function ( )
-* player.setWeapon: function (weaponid, integer)
-* player.giveMoney: function (integer)
-* player.getUniqueWorld: function ( )
-* player.getMoney: function ( )
-* player.setPosition: function (float, float, float)
-* player.putInVehicle: function (vehicleid, slot, arg2, arg3 )
-* player.getSkin: function ( )
-* player.setArmour: function (integer)
-* player.addSpeed: function (float, float, float)
-* player.setHeading: function ( arg0 )
-* player.getAimPosition: function ( )
-* player.getFPS: function ( )
-* player.getImmunityFlags: function ( )
-* player.getScore: function ( )
-* player.getUID: function ( )
-* player.setImmunityFlags: function ( arg0 )
-* player.getColour: function ( )
-* player.getPosition: function ( )
-* player.getGameKeys: function ( )
-* player.getOption: function ( arg0 )
-* player.giveWeapon: function (weaponid, integer)
-* player.getWeapon: function ( )
-* player.setImmunities: function (integer)
-* player.setAlpha: function ( arg0, arg1 )
-* player.setSpeed: function (float, float, float)
-* player.getWeaponAmmo: function ( )
-* player.getAction: function ( )
-* player.getAimDirection: function ( )
-* player.setColour: function ( arg0 )
-* player.getTeam: function ( )
-* player.getPing: function ( )
-* player.getUID2: function ( )
-* player.getSpeed: function ( )
-* player.isOnFire: function ( )
-* player.isCrouching: function ( )
-* player.getVehicle: function ( )
-* player.getDrunkHandling: function ( )
-* player.getWantedLevel: function ( )
-* player.getPlayerClass: function ( )
-* player.getAmmoAtSlot: function (integer)
-* player.restoreCamera: function ( )
-* player.isAway: function ( )
-* player.setDrunkHandling: function ( arg0 )
-* player.setAnimation: function ( arg0, arg1 )
-* player.redirectToServer: function (ip, port, nickname, serverpass, userpass)
-* player.setDrunkVisuals: function (integer)
-* player.isCameraLocked: function ( )
-* player.setWantedLevel: function (integer)
-* player.removeAllWeapons: function ( )
-* player.getDrunkVisuals: function ( )
-* player.removeWeapon: function (integer)
-* player.getId: function ( )
+* player.sendStream (Stream);
+* player.getName ();
+* player.setName (String);
+* player.getState ();
+* player.getWeaponAtSlot (Integer);
+* player.isStreamedForPlayer (Instance);
+* player.setSecondaryWorld (Integer);
+* player.setCameraPosition (float fPosX, float fPosY, float fPosZ, float fLookX, float fLookY, float fLookZ);
+* player.getStandingOnObject ();
+* player.removeFromVehicle ();
+* player.setSpectateTarget (instance);
+* player.isCompatibleWithWorld (Integer);
+* player.getSpectateTarget ();
+* player.requestModuleList ();
+* player.getInVehicleStatus ();
+* player.getSecondaryWorld ();
+* player.getStandingOnVehicle ();
+* player.isAdmin ();
+* player.getIP ();
+* player.setAdmin (Integer);
+* player.kick ();
+* player.ban ();
+* player.isSpawned ();
+* player.getUniqueId ();
+* player.setSkin (Integer);
+* player.setWorld (Integer);
+* player.setScore (Integer);
+* player.isTyping ();
+* player.setWeaponSlot (Integer);
+* player.setMoney (Integer);
+* player.getWeaponSlot ();
+* player.getWorld ();
+* player.forceSpawn ();
+* player.forceSelect ();
+* player.getColourHex ();
+* player.setHealth (Integer);
+* player.getArmour ();
+* player.getImmunities ();
+* player.getHeading ();
+* player.getAlpha ();
+* player.setTeam (Integer);
+* player.getInVehicleSlot ();
+* player.setOption ( arg0, arg1 );
+* player.getHealth ();
+* player.setWeapon (weaponid, Integer);
+* player.giveMoney (Integer);
+* player.getUniqueWorld ();
+* player.getMoney ();
+* player.setPosition (Pos x, Pos y, Pos z);
+* player.putInVehicle (Integer vehicleid, Integer slot, Integer room, Integer warp);
+* player.getSkin ();
+* player.setArmour (Integer);
+* player.addSpeed (Pos x, Pos y, Pos z);
+* player.setHeading (Integer heading);
+* player.getAimPosition ();
+* player.getFPS ();
+* player.getImmunityFlags ();
+* player.getScore ();
+* player.getUID ();
+* player.setImmunityFlags (Flags);
+* player.getColour ();
+* player.getPosition ();
+* player.getGameKeys ();
+* player.getOption ( arg0 );
+* player.giveWeapon (weaponid, Integer);
+* player.getWeapon ();
+* player.setImmunities (Integer);
+* player.setAlpha (Integer alpha, Integer fade);
+* player.setSpeed (Pos x, Pos y, Pos z);
+* player.getWeaponAmmo ();
+* player.getAction ();
+* player.getAimDirection ();
+* player.setColour (RGB | HEX);
+* player.getTeam ();
+* player.getPing ();
+* player.getUID2 ();
+* player.getSpeed ();
+* player.isOnFire ();
+* player.isCrouching ();
+* player.getVehicle ();
+* player.getDrunkHandling ();
+* player.getWantedLevel ();
+* player.getPlayerClass ();
+* player.getAmmoAtSlot (Integer);
+* player.restoreCamera ();
+* player.isAway ();
+* player.setDrunkHandling (Integer level);
+* player.setAnimation (Integer group, Integer anim);
+* player.redirectToServer (Ip, Port, Nickname, Serverpass, Userpass);
+* player.setDrunkVisuals (Integer);
+* player.isCameraLocked ();
+* player.setWantedLevel (Integer);
+* player.removeAllWeapons ();
+* player.getDrunkVisuals ();
+* player.removeWeapon (Integer);
+* player.getId ();
