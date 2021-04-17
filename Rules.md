@@ -1,33 +1,33 @@
- 1 Mass
-   2 DimensionsX
-   3 DimensionsY
-   4 DimensionsZ
-   5 CentreOfMassX
-   6 CentreOfMassY
-   7 CentreOfMassZ
-   8 PercentSubmerged
-   9 TractionMultiplier
-  10 TractionLoss
-  11 TractionBias
-  12 NumberOfGears
-  13 MaxSpeed
-  14 Acceleration
-  15 DriveType
-  16 EngineType
-  17 BrakeDeceleration
-  18 BrakeBias
-  19 SteeringLock
-  20 SuspensionForceLevel
-  21 SuspensionDampening
-  22 SeatOffset
-  23 DamageMultiplier
-  24 SuspensionUpperLimit
-  25 SuspensionLowerLimit
-  26 SuspensionBias
-  27 SuspensionAntiDive
-  28 Flags
-  29 LightsFront
-  30 LightsRear
-  31 SuperiorGrip
-  32 FlyingMode
-  33 DriveOnWater
+1. Mass
+1. DimensionsX
+1. DimensionsY
+1. DimensionsZ
+1. CentreOfMassX
+1. CentreOfMassY
+1. CentreOfMassZ
+1. PercentSubmerged
+1. TractionMultiplier
+1. TractionLoss
+1. TractionBias
+1. NumberOfGears
+1. MaxSpeed
+1. Acceleration
+1. DriveType
+1. EngineType
+1. BrakeDeceleration
+1. BrakeBias
+1. SteeringLock
+1. SuspensionForceLevel
+1. SuspensionDampening
+1. SeatOffset
+1. DamageMultiplier
+1. SuspensionUpperLimit
+1. SuspensionLowerLimit
+1. SuspensionBias
+1. SuspensionAntiDive
+1. Flags
+1. LightsFront
+1. LightsRear
+1. SuperiorGrip
+1. FlyingMode
+1. DriveOnWater
