@@ -35,7 +35,6 @@ Constructor:
 * server.setHandlingRule: function ()
 * server.getHandlingRule: function ()
 * server.resetHandling: function ()
-* server.createPickup: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )
 * server.playSound: function ()
 * server.getKeyBind: function ()
 * server.registerKeyBind: function ()
@@ -92,5 +91,8 @@ Constructor:
 * server.resetWeaponDataValue: function ()
 * server.handlingRuleExists: function ()
 * server.getKillCommandDelay: function ()
-* server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 )
 * server.print: function()
+
+1. Constructors
+ - server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 )
+ - server.createPickup: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7 )
