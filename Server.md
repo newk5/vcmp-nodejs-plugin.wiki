@@ -22,7 +22,6 @@ Constructor:
 * server.hideMapObject: function ()
 * server.removeKeyBind: function ()
 * server.getOption: function ()
-* server.addPlayerClass: function ()
 * server.getVehicle: function ( arg0 )
 * server.getAllVehicles: function ( )
 * server.getGravity: function ()
@@ -96,3 +95,4 @@ Constructor:
  >- server.createObject: function (model, world, pos x, pos y, pos z, alpha);
  >- server.createExplosion: function (world, type, pos x, pos y, pos z, source id, bool groundlevel);
  >- server.createVehicle: function (model, world, pos x, pos y, pos z, angle, primary colour, secondary colour );
+ >- server.addPlayerClass: function ()
