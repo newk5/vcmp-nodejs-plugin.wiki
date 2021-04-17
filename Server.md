@@ -92,7 +92,7 @@ Constructor:
 
 1. Constructors
  >- server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 );
- >- server.createPickup (model, world, quantity, pos x, pos y, pos z, alpha, automatic);
+ >- server.createPickup funtion (model, world, quantity, pos x, pos y, pos z, alpha, automatic);
  >- server.createObject: function (model, world, pos x, pos y, pos z, alpha);
  >- server.createExplosion: function (world, type, pos x, pos y, pos z, source id, bool groundlevel);
  >- server.createVehicle: function (model, world, pos x, pos y, pos z, angle, primary colour, secondary colour );
