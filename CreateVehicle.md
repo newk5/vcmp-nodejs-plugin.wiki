@@ -56,7 +56,7 @@ Constructor
 
 Handlings
 
-* Vehicle.setHandlingRule ( arg0, arg1 );
+* Vehicle.setHandlingRule (Integer rules, Float value);
 * Vehicle.resetHandling ();
 * Vehicle.getHandlingRule ( arg0 );
 * Vehicle.handlingRuleExists ( arg0 );
