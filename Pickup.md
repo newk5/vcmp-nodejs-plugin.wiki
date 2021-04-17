@@ -1,4 +1,4 @@
->   'isStreamedForPlayer: function ( instance )'
+>   'isStreamedForPlayer: function ( instance )' [b]
 >   'setAutomaticTimer: function ( integer )'
 >   'getAutomaticTimer: function ( )'
 >   'setAlpha: function ( integer )',
