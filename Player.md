@@ -1,8 +1,6 @@
 constructor
 > Player: player
 
-***
-
 * player.sendStream: function (stream)
 * player.getName: function ( )
 * player.setName: function (string)
