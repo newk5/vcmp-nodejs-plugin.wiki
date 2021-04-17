@@ -12,7 +12,7 @@
 >   'refresh: function ( )',
 >   'isAutomatic: function ( )',
 >   'setPosition: function ( float, float, float )',
->   'getModel: function ( )',
->   'delete: function ( )',
->   'isValid: function ( )',
->   'print: function()'
+  'getModel: function ( )',
+  'delete: function ( )',
+ 'isValid: function ( )',
+  'print: function()'
