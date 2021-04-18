@@ -20,4 +20,4 @@ constructor
 
 >Example:
 
-[server](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Server).createPickup (400, player.getWorld (), 1,  player.getPosition().x, player.getPosition().y, player.getPosition().z, 50, false);
+[server](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Server).createPickup (400, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getWorld (), 1,  [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().x, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().y, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().z, 50, false);
