@@ -17,3 +17,7 @@ constructor
 * Pickup.setPosition (Pos x, Pos y, Pos z);
 * Pickup.getModel ();
 * Pickup.delete: function ( )
+
+>Example:
+
+[server](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Server).createPickup (400, player.getWorld (), 1,  player.getPosition().x, player.getPosition().y, player.getPosition().z, 50, false);
