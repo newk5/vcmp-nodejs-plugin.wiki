@@ -24,3 +24,7 @@ Constructor
 * Object.getRotationEuler ();
 * Object.getId ();
 * Object.print ();
+
+>Example
+
+[server](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Server).createObject(334, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getWorld (), [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().x, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().y, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().z, 100 )
