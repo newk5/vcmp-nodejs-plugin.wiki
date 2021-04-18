@@ -61,3 +61,7 @@ Handlings
 * Vehicle.getHandlingRule (Integer rule);
 * Vehicle.handlingRuleExists (Integer rule);
 * Vehicle.resetHandlingRule (Integer rule);
+
+> Example
+
+[server](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Server).createVehicle(200, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getWorld (), [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().x, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().y, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().z, 1.1, 2, 4);
