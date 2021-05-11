@@ -1,6 +1,5 @@
 sqlite patches
 
-> only tested on 64bits
 > directory: node_modules\sqlite3\lib\binding\napi-v3-win32-x64
 
 * Linux: [download](https://mega.nz/file/btsiBbjA#a-Z8bggl-xqLZtkLiLdRI_ldFgHZhWb4snUdNjMDlVo)
