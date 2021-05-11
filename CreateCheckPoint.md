@@ -2,7 +2,7 @@ Construtor
 > let Checkpoint =
 
 * Checkpoint.delete  ();
-* Checkpoint.getOwner  ();
+* Checkpoint.getOwner ();
 * Checkpoint.isStreamedForPlayer  ([Instance](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player));
 * Checkpoint.setColour  (Integer primary, Integer secondary, Integer ..., Integer ...);
 * Checkpoint.getPosition  ();
@@ -14,4 +14,4 @@ Construtor
 * Checkpoint.getRadius  ();
 * Checkpoint.getId  ();
 * Checkpoint.isValid  ();
-* Checkpoint.print (); 
+* Checkpoint.print ();` 
