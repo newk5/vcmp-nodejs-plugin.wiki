@@ -1,4 +1,4 @@
-sqlite patches
+_**sqlite patches**_
 
 > directory: node_modules\sqlite3\lib\binding\napi-v3-win32-x64
 
