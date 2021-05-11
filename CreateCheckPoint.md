@@ -1,4 +1,4 @@
-Construtor 
+Constructor 
 > let Checkpoint =
 
 * Checkpoint.delete  ();
