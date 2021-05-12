@@ -98,5 +98,5 @@ constructor
 
 ## Handlings
 
-* player.getDrunkHandling ();
-* player.setDrunkHandling (Integer level);
+* `player.getDrunkHandling ();`
+* `player.setDrunkHandling (Integer level);`
