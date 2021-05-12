@@ -86,12 +86,12 @@ Constructor:
 
 ## Handlings
 
-* server.handlingRuleExists(Integer rule);
-* server.setHandlingRule(Integer [rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling), Float value);
-* server.getHandlingRule(Integer rule);
-* server.resetHandling(Integer rule);
-* server.resetAllVehicleHandlings();
-* server.resetHandlingRule(Integer rule);
+* `server.handlingRuleExists(Integer rule);`
+* `server.setHandlingRule(Integer`[rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling)`, Float value);`
+* `server.getHandlingRule(Integer rule);`
+* `server.resetHandling(Integer rule);`
+* `server.resetAllVehicleHandlings();`
+* `server.resetHandlingRule(Integer rule);`
 
 ## Constructors
 
