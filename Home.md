@@ -13,10 +13,10 @@ _**better_sqlite3 patches**_
 
 _requirements_ **javaplugin.properties** :+1:
 ```
--  jvmLibPath= /usr/lib/jvm/java-version-openjdk-version/jre/lib/amd64/server/libjvm.so
--  mainEventsClass=com.github.newk5.vcmp.nodejs.plugin.ServerEventHandler
--  classPath=/directory/nodejs-vcmp-plugin.jar
--  maxMemory=12m
+jvmLibPath= /usr/lib/jvm/java-version-openjdk-version/jre/lib/amd64/server/libjvm.so
+mainEventsClass=com.github.newk5.vcmp.nodejs.plugin.ServerEventHandler
+classPath=/directory/nodejs-vcmp-plugin.jar
+maxMemory=12m
 ```
 
 **place the file in the directory given and then restart server.**
