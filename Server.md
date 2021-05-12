@@ -84,16 +84,16 @@ Constructor:
 * server.getKillCommandDelay ();
 * server.print ();
 
-Handlings
+## Handlings
 
 * server.handlingRuleExists(Integer rule);
-* server.setHandlingRule(Integer [rules](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Rules), Float value);
+* server.setHandlingRule(Integer [rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling), Float value);
 * server.getHandlingRule(Integer rule);
 * server.resetHandling(Integer rule);
 * server.resetAllVehicleHandlings();
 * server.resetHandlingRule(Integer rule);
 
-Constructors
+## Constructors
 
 * server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 );
 * server.createPickup: funtion (model, world, quantity, pos x, pos y, pos z, alpha, automatic);
