@@ -54,7 +54,9 @@ Constructor
 * Vehicle.isValid ();
 * Vehicle.print ();
 
-Handlings
+
+
+## Handlings
 
 * Vehicle.setHandlingRule (Integer [rules](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Rules), Float value);
 * Vehicle.resetHandling ();
@@ -62,6 +64,9 @@ Handlings
 * Vehicle.handlingRuleExists (Integer rule);
 * Vehicle.resetHandlingRule (Integer rule);
 
-> Example
+
+
+
+## Example
 
 [server](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Server).createVehicle(200, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getWorld (), [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().x, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().y, [player](https://github.com/newk5/vcmp-nodejs-plugin/wiki/Player).getPosition().z, 1.1, 2, 4);
