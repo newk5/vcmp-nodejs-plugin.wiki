@@ -58,14 +58,11 @@ Constructor
 
 ## Handlings
 
-* Vehicle.setHandlingRule (Integer [rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling), Float value);
-* Vehicle.resetHandling ();
-* Vehicle.getHandlingRule (Integer rule);
-* Vehicle.handlingRuleExists (Integer rule);
-* Vehicle.resetHandlingRule (Integer rule);
-
-
-
+* `Vehicle.setHandlingRule (Integer`[rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling)`, Float value);`
+* `Vehicle.resetHandling ();`
+* `Vehicle.getHandlingRule (Integer rule);`
+* `Vehicle.handlingRuleExists (Integer rule);`
+* `Vehicle.resetHandlingRule (Integer rule);`
 
 
 > Example
