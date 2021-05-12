@@ -86,18 +86,18 @@ Constructor:
 
 ## Handlings
 
-* server.handlingRuleExists(Integer rule);
-* server.setHandlingRule(Integer [rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling), Float value);
-* server.getHandlingRule(Integer rule);
-* server.resetHandling(Integer rule);
-* server.resetAllVehicleHandlings();
-* server.resetHandlingRule(Integer rule);
+* `server.handlingRuleExists(Integer rule);`
+* `server.setHandlingRule(Integer [rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling), Float value);`
+* `server.getHandlingRule(Integer rule);`
+* `server.resetHandling(Integer rule);`
+* `server.resetAllVehicleHandlings();`
+* `server.resetHandlingRule(Integer rule);`
 
 ## Constructors
 
-* server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 );
-* server.createPickup: funtion (model, world, quantity, pos x, pos y, pos z, alpha, automatic);
-* server.createObject: function (model, world, pos x, pos y, pos z, alpha);
-* server.createExplosion: function (world, type, pos x, pos y, pos z, source id, bool groundlevel);
-* server.createVehicle: function (model, world, pos x, pos y, pos z, angle, primary colour, secondary colour );
-* server.addPlayerClass: function ();
+* `server.createCheckPoint: function ( arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10 );`
+* `server.createPickup: funtion (model, world, quantity, pos x, pos y, pos z, alpha, automatic);`
+* `server.createObject: function (model, world, pos x, pos y, pos z, alpha);`
+* `server.createExplosion: function (world, type, pos x, pos y, pos z, source id, bool groundlevel);`
+* `server.createVehicle: function (model, world, pos x, pos y, pos z, angle, primary colour, secondary colour );`
+* `server.addPlayerClass: function ();`
