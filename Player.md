@@ -96,7 +96,7 @@ constructor
 * player.removeWeapon (Integer);
 * player.getId ();
 
-Handlings
+## Handlings
 
 * player.getDrunkHandling ();
 * player.setDrunkHandling (Integer level);
