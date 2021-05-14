@@ -11,6 +11,8 @@ _**better_sqlite3 patches**_
 * Windows: [download](https://mega.nz/file/X5tQ3KzQ#MiuFyN6116oSlp07fSVQK6-gT9LvXxKh8Dt5lwVzlBE) 
    - `node_modules\better-sqlite3\build\Release`
 
+**place the file in the directory given and then restart server.**
+
 ##  javaplugin
 
 ```
@@ -20,5 +22,5 @@ classPath=/directory/nodejs-vcmp-plugin.jar
 maxMemory=12m
 ```
 
-**place the file in the directory given and then restart server.**
+
 
