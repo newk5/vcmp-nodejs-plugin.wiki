@@ -35,7 +35,6 @@ constructor
 * player.getWorld ();
 * player.forceSpawn ();
 * player.forceSelect ();
-* player.getColourHex ();
 * player.setHealth (Integer);
 * player.getArmour ();
 * player.getImmunities ();
@@ -61,7 +60,7 @@ constructor
 * player.getScore ();
 * player.getUID ();
 * player.setImmunityFlags (Flags);
-* player.getColour ();
+* player.getColour (RGB | HEX);
 * player.getPosition ();
 * player.getGameKeys ();
 * player.getOption ( arg0 );
@@ -95,6 +94,9 @@ constructor
 * player.getDrunkVisuals ();
 * player.removeWeapon (Integer);
 * player.getId ();
+
+## How to add new keys to the player object?
+- player.data.key = "data";
 
 ## Handlings
 
