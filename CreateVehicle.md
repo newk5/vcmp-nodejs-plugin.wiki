@@ -25,11 +25,8 @@ Constructor
 * Vehicle.setLightsData (Boolean);
 * Vehicle.setTaxiLight (Boolean);
 * Vehicle.setPosition (Pos x, Pos y, Pos z);
-* Vehicle.getDamage ();
 * Vehicle.getRotationEuler ();
-* Vehicle.setDamage (Integer);
 * Vehicle.getSpawnPosition ();
-* Vehicle.getDamageHex ();
 * Vehicle.getHealth ();
 * Vehicle.getTaxiLight ();
 * Vehicle.setRadio (Integer id);
