@@ -47,6 +47,12 @@ Constructor
 * Vehicle.setOption ( arg0, arg1 );
 * Vehicle.setSpawnPosition (Pos x, Pos y, Pos x);
 * Vehicle.getColours ();
+* Vehicle.getTyreStatus (); 
+* Vehicle.getDoorStatus (); 
+* Vehicle.setDoorStatus (int,int);
+* Vehicle.setTyreStatus (int,int);
+* Vehicle.getPanelStatus (int,int);
+* Vehicle.setPanelStatus (int,int)
 * Vehicle.getId ();
 * Vehicle.isValid ();
 * Vehicle.print ();
