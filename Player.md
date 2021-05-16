@@ -105,8 +105,8 @@ constructor
 
 
 ## How to add new keys to the player object?
-- player.data.key = "data"; //to add new key
-- player.data.key //to access
+- player.data.key = "data"; (to add new key)
+- player.data.key  (to access)
 
 
 
