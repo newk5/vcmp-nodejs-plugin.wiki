@@ -73,7 +73,7 @@ constructor
 * player.getAction ();
 * player.getAimDirection ();
 * player.setColour (args);
-**How to add colour?**
+`How to add colour?`
   - player.setColour({r:54, g:215, b:150}); //rgb format
   - player.setColour(0xFF0FF1CE); //hexadecimal format
 * player.getTeam ();
