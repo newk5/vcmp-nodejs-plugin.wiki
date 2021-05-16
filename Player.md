@@ -63,7 +63,8 @@ constructor
 * player.getScore ();
 * player.getUID ();
 * player.setImmunityFlags (Flags);
-* player.getColour ("RGB"); or player.getColour (); for hexadecimal
+* player.getColour ("RGB"); // rgb 
+  - player.getColour (); // hexadecimal
 * player.getPosition ();
 * player.getGameKeys ();
 * player.getOption ( arg0 );
