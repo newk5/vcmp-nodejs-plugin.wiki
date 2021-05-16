@@ -60,7 +60,7 @@ constructor
 * player.getScore ();
 * player.getUID ();
 * player.setImmunityFlags (Flags);
-* player.getColour (RGB | HEX);
+* player.getColour ("RGB"); or player.getColour (); for hexadecimal
 * player.getPosition ();
 * player.getGameKeys ();
 * player.getOption ( arg0 );
@@ -72,7 +72,10 @@ constructor
 * player.getWeaponAmmo ();
 * player.getAction ();
 * player.getAimDirection ();
-* player.setColour (RGB | HEX);
+* player.setColour (args);
+**How to add colour?**
+  - player.setColour({r:54, g:215, b:150}); //rgb format
+  - player.setColour(0xFF0FF1CE); //hexadecimal format
 * player.getTeam ();
 * player.getPing ();
 * player.getUID2 ();
@@ -94,9 +97,13 @@ constructor
 * player.getDrunkVisuals ();
 * player.removeWeapon (Integer);
 * player.getId ();
+* player.isValid ();
+
 
 ## How to add new keys to the player object?
 - player.data.key = "data";
+- player.attachData (d);
+
 
 ## Handlings
 
