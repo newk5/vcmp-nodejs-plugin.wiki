@@ -87,7 +87,7 @@ Constructor:
 ## Handlings
 
 * `server.handlingRuleExists(Integer rule);`
-* `server.setHandlingRule(Integer`[rules](http://wiki.adtec.ovh/wiki/Changing_Vehicle_Handling)`, Float value);`
+* `server.setHandlingRule(Integer`[rules](https://github.com/newk5/vcmp-nodejs-plugin/blob/master/src/main/resources/VCMPGlobals.js#L117)`, Float value);`
 * `server.getHandlingRule(Integer rule);`
 * `server.resetHandling(Integer rule);`
 * `server.resetAllVehicleHandlings();`
