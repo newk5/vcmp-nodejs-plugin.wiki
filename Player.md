@@ -42,7 +42,10 @@ constructor
 * player.getAlpha ();
 * player.setTeam (Integer);
 * player.getInVehicleSlot ();
-* player.setOption ( arg0, arg1 );
+* player.setOption (constant, toggle);
+  `You can use this with the constants console.log(VCMP.Player.Option);`
+   - `showing player on radar` player.setOption(VCMP.Player.Option.ShowMarkers, true);
+   - `removing player on radar` player.setOption(VCMP.Player.Option.ShowMarkers, false);
 * player.getHealth ();
 * player.setWeapon (weaponid, Integer);
 * player.giveMoney (Integer);
