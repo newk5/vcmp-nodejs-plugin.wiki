@@ -1,4 +1,4 @@
-**Creating a stream and sending it to a player:**
+> **Creating a stream and sending it to a player:**
 ```javascript
    const stream = new VCMPStream();
    stream.writeString("lalaya");
@@ -7,7 +7,7 @@
    stream.writeByte(3);
    stream.send(player);
 ```
-**Reading a stream sent from the client:**
+> **Reading a stream sent from the client:**
 ```javascript
 function onClientScriptData(player, stream) {
     let str = stream.readString();
