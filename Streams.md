@@ -10,7 +10,7 @@ Creating a stream and sending it to a player:
 Reading a stream sent from the client:
 ```javascript
 function onClientScriptData(player, stream) {
-    let str = tream.readString();
+    let str = stream.readString();
     let flt = stream.readFloat();
     let int = stream.readInt();
     let byte = stream.readByte();
