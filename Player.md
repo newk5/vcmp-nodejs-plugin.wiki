@@ -52,7 +52,7 @@ constructor
 * player.getUniqueWorld ();
 * player.getMoney ();
 * player.setPosition (Pos x, Pos y, Pos z);
-* player.putInVehicle (Integer vehicleid, Integer slot, Integer room, Integer warp);
+* player.putInVehicle (Integer vehicleid, Integer slot, Boolean room, Boolean warp);
 * player.getSkin ();
 * player.setArmour (Integer);
 * player.addSpeed (Pos x, Pos y, Pos z);
